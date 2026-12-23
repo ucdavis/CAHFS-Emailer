@@ -138,6 +138,7 @@ try
 
     // Settings for HTTP Secure Transport Service
     // See https://aka.ms/aspnetcore-hsts
+    /*
     builder.Services.AddHsts(options =>
     {
         options.Preload = false;
@@ -146,7 +147,7 @@ try
         options.ExcludedHosts.Add("ucdavis.edu");
         options.ExcludedHosts.Add("vetmed.ucdavis.edu");
     });
-
+    */
     // Settings when forcing HTTPS
     /*
     builder.Services.AddHttpsRedirection(options =>
@@ -209,7 +210,7 @@ try
     {
         app.UseExceptionHandler("/Error");
         // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-        app.UseHsts();
+        //app.UseHsts();
     }
     else
     {
@@ -217,7 +218,7 @@ try
     }
 
     app.UseStaticFiles();
-    app.UseHttpsRedirection();
+    //app.UseHttpsRedirection();
 
     app.UseRouting();
     app.UseAuthentication();
