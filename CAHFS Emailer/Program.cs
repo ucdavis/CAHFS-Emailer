@@ -138,6 +138,7 @@ try
 
     // Settings for HTTP Secure Transport Service
     // See https://aka.ms/aspnetcore-hsts
+    /*
     builder.Services.AddHsts(options =>
     {
         options.Preload = false;
@@ -146,7 +147,7 @@ try
         options.ExcludedHosts.Add("ucdavis.edu");
         options.ExcludedHosts.Add("vetmed.ucdavis.edu");
     });
-
+    */
     // Settings when forcing HTTPS
     /*
     builder.Services.AddHttpsRedirection(options =>
